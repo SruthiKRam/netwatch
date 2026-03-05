@@ -2,7 +2,7 @@
 
 > A real-time network packet capture and threat detection dashboard built with vanilla JavaScript, Python backend simulation, and a terminal CLI tool.
 
-![NetWatch Dashboard](docs/screenshot-placeholder.png)
+
 
 ---
 
