@@ -1,12 +1,12 @@
-# 🛡️ NetWatch — Network Security Analyzer
+#  NetWatch — Network Security Analyzer
 
 > A real-time network packet capture and threat detection dashboard built with vanilla JavaScript, Python backend simulation, and a terminal CLI tool.
 
-![NetWatch Dashboard](docs/screenshot-placeholder.png)
+
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 NetWatch is a **cybersecurity monitoring tool** that demonstrates:
 
@@ -20,7 +20,7 @@ This project is structured to reflect a real-world security tool codebase — se
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 netwatch/
@@ -64,7 +64,7 @@ netwatch/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Option 1 — Browser Only (No Install)
 ```bash
@@ -77,7 +77,7 @@ python3 -m http.server 8080 && open http://localhost:8080
 ### Option 2 — Full Stack with Python Simulator
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourusername/netwatch.git
+git clone https://github.com/SruthiKRam/netwatch.git
 cd netwatch
 
 # 2. Install Python dependencies
@@ -98,24 +98,24 @@ chmod +x scripts/run_demo.sh
 
 ---
 
-## ⚙️ Features
+##  Features
 
 | Feature | Description |
-|---|---|
-| 📡 Live Packet Stream | Real-time capture with protocol classification (TCP/UDP/ICMP/DNS/HTTP/HTTPS) |
-| 🔴 Threat Detection | Rule-based engine detecting 8+ attack signatures |
-| 🌍 Geo IP Tracking | Maps source IPs to countries, flags suspicious origins |
-| 📊 Bandwidth Chart | Rolling 30-second timeline with in/out traffic |
-| 🔍 Packet Filter | Live search/filter by IP, port, or protocol |
-| 📁 Log Export | Export session to JSON or CSV via Python script |
-| 🧪 Unit Tests | JS + Python test coverage for core modules |
+
+|  Live Packet Stream | Real-time capture with protocol classification (TCP/UDP/ICMP/DNS/HTTP/HTTPS) |
+|  Threat Detection | Rule-based engine detecting 8+ attack signatures |
+|  Geo IP Tracking | Maps source IPs to countries, flags suspicious origins |
+|  Bandwidth Chart | Rolling 30-second timeline with in/out traffic |
+|  Packet Filter | Live search/filter by IP, port, or protocol |
+|  Log Export | Export session to JSON or CSV via Python script |
+|  Unit Tests | JS + Python test coverage for core modules |
 
 ---
 
-## 🔍 Threat Signatures Detected
+##  Threat Signatures Detected
 
 | Signature | Detection Method | Severity |
-|---|---|---|
+
 | Port Scan | >15 unique ports from single IP in 10s | Critical |
 | SYN Flood | High rate of SYN-only packets | Critical |
 | Brute Force | >10 failed auth attempts on SSH/FTP | High |
@@ -127,7 +127,7 @@ chmod +x scripts/run_demo.sh
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 ```bash
 # JavaScript unit tests (Node.js required)
@@ -139,7 +139,7 @@ python3 -m pytest tests/test_packet_engine.py -v
 
 ---
 
-## 🐍 Python Scripts
+##  Python Scripts
 
 ### `packet_simulator.py`
 Generates synthetic network traffic mimicking real pcap data.
@@ -161,10 +161,10 @@ python3 scripts/log_exporter.py --input session.json --format csv --output repor
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
-|---|---|
+
 | Frontend | HTML5, CSS3, Vanilla JavaScript (ES6+) |
 | Visualization | Canvas API (custom chart renderer) |
 | Backend Simulation | Python 3.10+ |
@@ -174,7 +174,7 @@ python3 scripts/log_exporter.py --input session.json --format csv --output repor
 
 ---
 
-## 📐 Architecture
+##  Architecture
 
 ```
 ┌─────────────────────────────────┐
@@ -203,20 +203,13 @@ python3 scripts/log_exporter.py --input session.json --format csv --output repor
 └─────────────────────────────────┘
 ```
 
----
 
-## 📄 License
 
-MIT License — free to use, modify, and distribute.
+## Author Name : SruthiKR
 
----
-
-## 👤 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+**Sruthi KR**
+- GitHub: [@SruthiKRam](https://github.com/SruthiKRam)
+- LinkedIn: https://www.linkedin.com/in/sruthi-k-r-7658581b2/
 
 ---
 
-> ⭐ Star this repo if you found it useful!
