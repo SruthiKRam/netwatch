@@ -77,7 +77,7 @@ python3 -m http.server 8080 && open http://localhost:8080
 ### Option 2 — Full Stack with Python Simulator
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourusername/netwatch.git
+git clone https://github.com/SruthiKRam/netwatch.git
 cd netwatch
 
 # 2. Install Python dependencies
